@@ -1,7 +1,7 @@
 flask
 requests
 gunicorn
-redis>=8.1,<9
+redis>=8.2.0,<9
 rq
 pillow>=13.0.0
 wheel>=0.48.0
